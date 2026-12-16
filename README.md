@@ -33,4 +33,8 @@ This project analyzes cafe sales data to understand customer behavior, product p
 See the dashboard insights report for detailed findings and recommendations.
 
 ## Dashboard Preview
-![cafe-dashboard](Dashboard.png)
+![Cafe-Dashboard](cafe-dashboard/Dashboard.png)
+
+## 📬 Contact
+* LinkedIn: https://www.linkedin.com/in/gamal-ali-0b19b02a7/ 
+
