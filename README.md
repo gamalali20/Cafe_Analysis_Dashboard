@@ -33,4 +33,4 @@ This project analyzes cafe sales data to understand customer behavior, product p
 See the dashboard insights report for detailed findings and recommendations.
 
 ## Dashboard Preview
-![Cafe Analysis Dashboard](dashboard_screenshot.png)
+![cafe-dashboard](Dashboard.png)
